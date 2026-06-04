@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>House of Klear — Product Comparison</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-hok">House of Klear</span>
+        <span class="logo-tag">Product Comparison Tool</span>
+      </div>
+      <nav>
+        <button class="nav-btn active" data-category="clears">Clear Coats</button>
+        <button class="nav-btn" data-category="primers">Primers</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>See How SPI Stacks Up</h1>
+    <p>Select a competitor product to compare it side-by-side with the equivalent SPI product from Southern Polyurethanes.</p>
+  </section>
+
+  <!-- Selector -->
+  <section class="selector-section">
+    <div class="selector-inner">
+
+      <div class="selector-col">
+        <label>Competitor Brand</label>
+        <select id="brand-select">
+          <option value="">— Select Brand —</option>
+        </select>
+      </div>
+
+      <div class="selector-col">
+        <label>Competitor Product</label>
+        <select id="competitor-select" disabled>
+          <option value="">— Select Product —</option>
+        </select>
+      </div>
+
+      <div class="selector-col">
+        <label>SPI Product to Compare</label>
+        <select id="spi-select">
+          <option value="">— Select SPI Product —</option>
+        </select>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Comparison Table -->
+  <section class="comparison-section" id="comparison-section" style="display:none">
+    <div class="comparison-inner">
+
+      <div class="compare-header">
+        <div class="compare-col label-col"></div>
+        <div class="compare-col spi-col">
+          <div class="brand-badge spi-badge">SPI</div>
+          <div class="product-name" id="spi-product-name"></div>
+          <div class="brand-name">Southern Polyurethanes</div>
+        </div>
+        <div class="compare-col comp-col">
+          <div class="brand-badge comp-badge">COMPETITOR</div>
+          <div class="product-name" id="comp-product-name"></div>
+          <div class="brand-name" id="comp-brand-name"></div>
+        </div>
+      </div>
+
+      <div class="compare-body" id="compare-body"></div>
+
+      <div class="spi-wins-banner" id="spi-wins-banner"></div>
+
+    </div>
+  </section>
+
+  <!-- Empty state -->
+  <section class="empty-state" id="empty-state">
+    <div class="empty-icon">⚗️</div>
+    <p>Select a competitor product and an SPI product above to see the comparison.</p>
+  </section>
+
+  <footer>
+    <p>House of Klear &mdash; Powered by Southern Polyurethanes (SPI)</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
